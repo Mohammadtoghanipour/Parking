@@ -1,7 +1,7 @@
-minutes_free=15
-hour_first=20_000
-hour_next=15_000
-cap_dayli=150_000
+MINUTES_FREE=15
+HOUR_FIRST=20_000
+HOUR_NEXT=15_000
+CAP_DAYLI=150_000
 car_count=0
 total_income=0
 free_count=0
@@ -23,16 +23,16 @@ while True :
             Text = input ("Minutesparked=")
             if  Text.isdecimal() and int (Text) >0:
                 minutes = int (Text)
-                if minutes <= minutes_free:
+                if minutes <= MINUTES_FREE:
                     fee=0
                     print("Data Park=" + plate, "And", Text)
                     print("Price=", fee)
                     break
                 else :
                     hours=(minutes+59)//60
-                    fee=hour_first+(hours-1)*hour_next
-                    if(fee > cap_dayli):
-                        fee = cap_dayli
+                    fee=HOUR_FIRST+(hours-1)*HOUR_NEXT
+                    if(fee > CAP_DAYLI):
+                        fee = CAP_DAYLI
                     print ("Data Park="+plate,"And Time park",Text)
                     print ("Price=",fee)
                     break
